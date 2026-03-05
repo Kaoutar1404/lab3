@@ -1,83 +1,46 @@
-# 🚀 Android Mobile Lab : Saisie & Transmission
+# 📱 Android Intent Transfer : Lab Practice
 
-Ce dépôt contient une application Android conçue pour valider la maîtrise des **Intents** et la gestion des flux de données entre plusieurs activités.
-
----
-
-## 📋 Aperçu du Projet
-Le but de ce TP était de mettre en place un parcours utilisateur cohérent composé de deux étapes clés :
-
-* **Collecte d'informations** : Un écran de navigation initial permettant de saisir l'identité, les contacts et la localisation (Ville via un menu déroulant).
-* **Affichage Dynamique** : Une seconde interface qui réceptionne les variables et les affiche de manière structurée.
+Ce projet Java/Android met en avant l'interaction entre deux écrans (Activities) via le transfert de données utilisateur. L'application valide la saisie d'un formulaire et affiche un récapitulatif complet.
 
 ---
 
-## 🎬 Démo Fonctionnelle
-*Voici une capture vidéo montrant l'enchaînement des écrans et la persistance des données :*
-
-<div align="center">
-  <video src="htt# 🚀 Android Mobile Lab : Saisie & Transmission
-
-Ce dépôt contient une application Android conçue pour valider la maîtrise des **Intents** et la gestion des flux de données entre plusieurs activités.
-
----
-
-## 📋 Aperçu du Projet
-Le but de ce TP était de mettre en place un parcours utilisateur cohérent composé de deux étapes clés :
-
-* **Collecte d'informations** : Un écran de navigation initial permettant de saisir l'identité, les contacts et la localisation (Ville via un menu déroulant).
-* **Affichage Dynamique** : Une seconde interface qui réceptionne les variables et les affiche de manière structurée.
+## 🌟 Points Forts du Projet
+| Fonctionnalité | Description |
+| :--- | :--- |
+| **Saisie Intuitive** | Utilisation de champs texte optimisés pour le nom, l'email et le téléphone. |
+| **Sélection de Ville** | Intégration d'un widget `Spinner` pour une sélection rapide. |
+| **Navigation** | Passage d'arguments complexes via l'objet `Intent`. |
+| **Interface** | Design structuré avec une barre de retour (Navigation) et un bouton d'envoi. |
 
 ---
 
-## 🎬 Démo Fonctionnelle
-*Voici une capture vidéo montrant l'enchaînement des écrans et la persistance des données :*
+## 📽️ Aperçu Vidéo du Test
+*Visionnez ci-dessous le cycle complet de l'application (Saisie -> Envoi -> Affichage) :*
 
 <div align="center">
   <video src="https://github.com/user-attachments/assets/5cf75e2b-2458-4814-9a59-65e855757d75" width="300" controls>
-
-
-
-
-    Votre navigateur ne supporte pas la lecture de vidéos.
+    Lecture vidéo non supportée.
   </video>
 </div>
 
 ---
 
-## 🛠️ Stack Technique & Concepts
-* **Interface Utilisateur** : Utilisation de `XML Layouts` pour un rendu responsive.
-* **Widgets utilisés** : `EditText`, `Spinner` pour les villes, et `Button` de validation.
-* **Communication Inter-Activity** : Utilisation du mécanisme des **Intents** pour faire circuler les informations entre la classe principale et l'écran de destination.
+## 💻 Développement & Logique
+L'application repose sur les piliers suivants du développement Android :
+* **Layouts XML** : Définition des champs de saisie (`EditText`) et des conteneurs.
+* **Events** : Gestionnaire de clic (`OnClickListener`) sur le bouton d'envoi.
+* **Data Flow** : 
+    1. Récupération des données dans `MainActivity`.
+    2. Envoi via `intent.putExtra()`.
+    3. Extraction et affichage dans `Screen2`.
 
 ---
 
-## ⚙️ Configuration locale
-1. Clonez le projet : `git clone [Lien-du-depot]`
-2. Importez le dossier dans **Android Studio**.
-3. Assurez-vous d'avoir configuré un **Virtual Device (AVD)** ou de brancher un smartphone physique.
-4. Compilez et testez la saisie.
+## 🔧 Installation Rapide
+1. Téléchargez le code source.
+2. Ouvrez le projet dans votre IDE (**Android Studio**).
+3. Connectez un appareil ou lancez un émulateur.
+4. Appuyez sur **Run** pour déployer l'application.
 
 ---
-**Note :** Ce projet a été réalisé dans un cadre pédagogique pour démontrer la gestion des formulaires sur mobile." width="300" controls>
-    Votre navigateur ne supporte pas la lecture de vidéos.
-  </video>
-</div>
-
----
-
-## 🛠️ Stack Technique & Concepts
-* **Interface Utilisateur** : Utilisation de `XML Layouts` pour un rendu responsive.
-* **Widgets utilisés** : `EditText`, `Spinner` pour les villes, et `Button` de validation.
-* **Communication Inter-Activity** : Utilisation du mécanisme des **Intents** pour faire circuler les informations entre la classe principale et l'écran de destination.
-
----
-
-## ⚙️ Configuration locale
-1. Clonez le projet : `git clone [Lien-du-depot]`
-2. Importez le dossier dans **Android Studio**.
-3. Assurez-vous d'avoir configuré un **Virtual Device (AVD)** ou de brancher un smartphone physique.
-4. Compilez et testez la saisie.
-
----
-**Note :** Ce projet a été réalisé dans un cadre pédagogique pour démontrer la gestion des formulaires sur mobile.
+> **Note de l'étudiant** : Ce laboratoire permet de comprendre la manipulation des composants UI et le cycle de vie des activités.
